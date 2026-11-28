@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E3A8A,100:0EA5E9&height=210&section=header&text=Abdurahmon%20Qodirqulov&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Python%20Backend%20%26%20Telegram%20Bot%20Developer&descSize=18&descAlignY=60&animation=fadeIn" alt="Abdurahmon Qodirqulov Header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E3A8A,100:0EA5E9&height=210&section=header&text=Abdurahmon%20Qodirqulov&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Python%20Backend%20%E2%80%A2%20Telegram%20Bot%20Developer&descSize=18&descAlignY=60&animation=fadeIn" alt="Abdurahmon Qodirqulov Header" />
 </div>
 
 <p align="center">
